@@ -1,0 +1,6 @@
+# Greedy path deletion can use 3 paths here, but the minimum chain cover has size 2.
+# One optimal cover is 0 -> 1 and 2 -> 3.
+4 3
+0 1
+0 3
+2 3

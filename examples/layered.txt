@@ -1,0 +1,14 @@
+# Three-layer DAG. Minimum chain cover size is 3.
+8 12
+0 3
+0 4
+1 3
+1 4
+2 3
+2 4
+3 5
+3 6
+3 7
+4 5
+4 6
+4 7
